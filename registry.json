@@ -49,55 +49,6 @@
     }
   },
   {
-    "id": "-bot-a4e0",
-    "ticker": "$ACRT",
-    "chain": "bsc",
-    "mode": "full",
-    "repoName": "-bot-a4e0",
-    "ghOwner": "judemonie-project-1",
-    "status": "active",
-    "builtAt": 1776204678002,
-    "state": {
-      "caUnlocked": true,
-      "groupChatId": null,
-      "shoutoutOn": true
-    },
-    "analytics": {
-      "messages": 0,
-      "shills": 0,
-      "caReqs": 0,
-      "priceReqs": 0,
-      "joinedAt": 1776204678002
-    },
-    "d": {
-      "botToken": {
-        "_a": "8481396136",
-        "_b": "AAHmm4b02YbT7U0V0c-I_Ixk5Z90IqBAPhg"
-      },
-      "chain": "bsc",
-      "mode": "full",
-      "status": "launch",
-      "stage": "live",
-      "personality": "alpha",
-      "responseMode": "conversational",
-      "name": "APE CARTEL",
-      "ticker": "$ACRT",
-      "ca": "0xF730Eb411F298cc146dA5B81d2f0C6D1FEe71AA6",
-      "twitter": "https://x.com/ApeCartel_bsc",
-      "tg": "https://t.me/apecartel_bsc",
-      "narrative": "APE CARTEL is a movement. Built for dominance. Powered by pure degen ambition. Total community takeover.",
-      "supply": "1000000000",
-      "buyTax": "5",
-      "sellTax": "5",
-      "maxWalletPct": "4.9%",
-      "renounced": "RENOUNCED",
-      "locked": "LOCKED",
-      "silenceBreaker": "1800000",
-      "revealCmd": "",
-      "hideCmd": ""
-    }
-  },
-  {
     "id": "httpsxcomcakepnutcto-bot-j7i8",
     "ticker": "$CAKEPNUT",
     "chain": "bsc",
