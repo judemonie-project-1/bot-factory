@@ -98,55 +98,6 @@
     }
   },
   {
-    "id": "nrise-bot-16y4",
-    "ticker": "$NRISE",
-    "chain": "bsc",
-    "mode": "full",
-    "repoName": "nrise-bot-16y4",
-    "ghOwner": "judemonie-project-1",
-    "status": "active",
-    "builtAt": 1776300000000,
-    "state": {
-      "caUnlocked": true,
-      "groupChatId": null,
-      "shoutoutOn": true
-    },
-    "analytics": {
-      "messages": 0,
-      "shills": 0,
-      "caReqs": 0,
-      "priceReqs": 0,
-      "joinedAt": 1776300000000
-    },
-    "d": {
-      "botToken": {
-        "_a": "8693155027",
-        "_b": "AAHucie4XydxKSxyE-ltz16O2uPJ1pvvBlQ"
-      },
-      "chain": "bsc",
-      "mode": "full",
-      "status": "launch",
-      "stage": "live",
-      "personality": "alpha",
-      "responseMode": "focused",
-      "name": "NRISE",
-      "ticker": "$NRISE",
-      "ca": "0x13668f535efa4b09410b7224c07962446a5098c2",
-      "twitter": "https://x.com/nasarise_bsc",
-      "tg": "https://t.me/nasarise",
-      "narrative": "NASARISE is built for movement.\nEvery holder is part of the crew.\nEvery move pushes the mission forward.\nWe don’t stand still.\nWe rise.\nFrom ground level to deep space.\nThe earlier you board,\nthe stronger your position when we take off.\nDestination: Mars 🚀\n$NRICE 🌌",
-      "supply": "1M",
-      "buyTax": "5",
-      "sellTax": "5",
-      "maxWalletPct": "2%",
-      "renounced": "NOT RENOUNCED",
-      "locked": "LOCKED",
-      "silenceBreaker": "3600000",
-      "revealCmd": "",
-      "hideCmd": ""
-    }
-  },
-  {
     "id": "httpsxcomcakepnutcto-bot-j7i8",
     "ticker": "$CAKEPNUT",
     "chain": "bsc",
